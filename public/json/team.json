@@ -308,6 +308,13 @@
     }
   },
   {
+    "name": "Wang Ruizhe",
+    "position": "Software",
+    "links": {
+      "LinkedIn": "https://www.linkedin.com/in/ruizhe-wang-447904355"
+    }
+  },
+  {
     "name": "Paula Martín-Sacristán Casanova",
     "position": "Mecanica",
     "pfp1": "/img/members/paula_martin.png",
@@ -352,6 +359,13 @@
     "pfp1": "/img/members/iker_ruiz.png",
     "links": {
       "LinkedIn": ""
+    }
+  },
+  {
+    "name": "Lucia Pastor Ferrer",
+    "position": "Mecanica",
+    "links": {
+      "LinkedIn": "https://www.linkedin.com/in/lucia-pastor-ferrer-469256449"
     }
   },
   {
