@@ -15,6 +15,8 @@ interface TeamMember {
   remove?: string;
   pfp?: string;
   pfp1?: string;
+  // Foto que solo se ve en la ficha ampliada (al pasar el ratón); si no hay, se usa pfp1.
+  pfpHover?: string;
   links?: Record<string, string>;
 }
 
@@ -250,7 +252,7 @@ const socialLogos: Record<string, string> = {
                     <div class="expanded-content opacity-0 pointer-events-none absolute top-0 left-0 bg-[#383838] border-4 border-[#383838] rounded-[1.6rem] transition-all duration-300 z-50">
                       <span class="block relative parallax-container">
                         <img
-                          src={member.pfp1 ? member.pfp1 : "/img/mascot_png.png"}
+                          src={member.pfpHover ?? member.pfp1 ?? "/img/mascot_png.png"}
                           alt={member.name}
                           class="bottom-0 w-56 z-10 absolute transition-transform duration-300 ease-out person-image"
                         />

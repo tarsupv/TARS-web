@@ -16,11 +16,21 @@
     }
   },
   {
-    "name": "Gabriel Arnedo Espinosa",
+    "name": "Angela Abad",
     "position": "Finanzas",
     "isCoordinator": 1,
     "coordinator": "Departamento de Finanzas y Patrocinios",
+    "pfp1": "/img/members/angela_abad.png",
+    "links": {
+      "LinkedIn": ""
+    }
+  },
+  {
+    "name": "Gabriel Arnedo Espinosa",
+    "position": "Finanzas",
     "pfp1": "/img/members/gabriel_arnedo.png",
+    "pfpHover": "/img/members/gabriel_arnedo_ardilla.png",
+    "pfp": "/img/members/gabriel_arnedo_fondo.jpg",
     "links": {
       "LinkedIn": "https://www.linkedin.com/in/gabriel-arnedo-espinosa-30352a332/"
     }
@@ -46,14 +56,6 @@
     "pfp1": "/img/members/joan_dantas.png",
     "links": {
       "LinkedIn": "https://www.linkedin.com/in/joan-dantas-moreno-71b553441"
-    }
-  },
-  {
-    "name": "Angela Abad",
-    "position": "Imagen",
-    "pfp1": "/img/members/angela_abad.png",
-    "links": {
-      "LinkedIn": ""
     }
   },
   {
