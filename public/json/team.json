@@ -21,6 +21,8 @@
     "isCoordinator": 1,
     "coordinator": "Departamento de Finanzas y Patrocinios",
     "pfp1": "/img/members/angela_abad.png",
+    "pfpHover": "/img/members/angela_abad_disfraz.png",
+    "pfp": "/img/members/angela_abad_fondo.jpg",
     "links": {
       "LinkedIn": ""
     }
@@ -29,6 +31,8 @@
     "name": "Gabriel Arnedo Espinosa",
     "position": "Finanzas",
     "pfp1": "/img/members/gabriel_arnedo.png",
+    "pfpHover": "/img/members/gabriel_arnedo_ardilla.png",
+    "pfp": "/img/members/gabriel_arnedo_fondo.jpg",
     "links": {
       "LinkedIn": "https://www.linkedin.com/in/gabriel-arnedo-espinosa-30352a332/"
     }
@@ -63,6 +67,8 @@
     "isCoordinator": 1,
     "coordinator": "Departamento de Imagen",
     "pfp1": "/img/members/pedro_diaz.png",
+    "pfpHover": "/img/members/pedro_diaz_disfraz.png",
+    "pfp": "/img/members/pedro_diaz_fondo.jpg",
     "links": {
       "LinkedIn": "https://www.linkedin.com/in/pedrodiazmasa/"
     }
@@ -80,6 +86,8 @@
     "isCoordinator": 1,
     "coordinator": "Departamento de Software",
     "pfp1": "/img/members/francisco_nortes.png",
+    "pfpHover": "/img/members/francisco_nortes_disfraz.png",
+    "pfp": "/img/members/francisco_nortes_fondo.jpg",
     "links": {
       "LinkedIn": "https://www.linkedin.com/in/francisco-nortes-novikov-a24864234/"
     }
@@ -90,6 +98,8 @@
     "coordinator": "Presidente",
     "remove": "https://picsum.photos/200/200?random=1",
     "pfp1": "/img/members/enric_talens.png",
+    "pfpHover": "/img/members/enric_talens_disfraz.png",
+    "pfp": "/img/members/enric_talens_fondo.jpg",
     "links": {
       "LinkedIn": ""
     }
@@ -130,6 +140,8 @@
     "name": "Christian Martinez Cánovas",
     "position": "Mecanica",
     "pfp1": "/img/members/christian_martinez.png",
+    "pfpHover": "/img/members/christian_martinez_disfraz.png",
+    "pfp": "/img/members/christian_martinez_fondo.jpg",
     "links": {
       "LinkedIn": "https://www.linkedin.com/in/christian-mart%C3%ADnez-1530b4330/"
     },
@@ -150,6 +162,8 @@
     "isCoordinator": 1,
     "coordinator": "Departamento de Electronica",
     "pfp1": "/img/members/enrique_heredia.png",
+    "pfpHover": "/img/members/enrique_heredia_gorila.png",
+    "pfp": "/img/members/enrique_heredia_fondo.jpg",
     "links": {
       "LinkedIn": "https://www.linkedin.com/in/enrique-heredia-lidón-b179b32b8?utm_source=share_via&utm_content=profile&utm_medium=member_android"
     }
@@ -208,6 +222,8 @@
     "isCoordinator": 1,
     "coordinator": "Departamento de Microrobótica",
     "pfp1": "/img/members/enrique_sancho.png",
+    "pfpHover": "/img/members/enrique_sancho_disfraz.png",
+    "pfp": "/img/members/fondo_enrique_hugo.jpg",
     "links": {
       "LinkedIn": ""
     }
@@ -218,6 +234,8 @@
     "isCoordinator": 1,
     "coordinator": "Departamento de Microrobótica",
     "pfp1": "/img/members/hugo_maset.png",
+    "pfpHover": "/img/members/hugo_maset_disfraz.png",
+    "pfp": "/img/members/fondo_enrique_hugo.jpg",
     "links": {
       "LinkedIn": "https://www.linkedin.com/in/hugo-maset-cerdà-31095234a?utm_source=share_via&utm_content=profile&utm_medium=member_ios"
     }
