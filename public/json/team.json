@@ -36,6 +36,7 @@
   {
     "name": "Pau Buigues Buigues",
     "position": "Finanzas",
+    "pfp1": "/img/members/pau_buigues.png",
     "links": {
       "LinkedIn": "https://www.linkedin.com/in/pau-buigues-buigues-971423356"
     }
@@ -302,6 +303,7 @@
   {
     "name": "Wang Ruizhe",
     "position": "Software",
+    "pfp1": "/img/members/wang_ruizhe.png",
     "links": {
       "LinkedIn": "https://www.linkedin.com/in/ruizhe-wang-447904355"
     }
@@ -325,6 +327,7 @@
   {
     "name": "Guillem Ramón Escuita",
     "position": "Mecanica",
+    "pfp1": "/img/members/guillem_ramon.png",
     "links": {
       "LinkedIn": ""
     }
@@ -358,6 +361,22 @@
     "position": "Mecanica",
     "links": {
       "LinkedIn": "https://www.linkedin.com/in/lucia-pastor-ferrer-469256449"
+    }
+  },
+  {
+    "name": "Robert Sócrates Mayor Santos",
+    "position": "Mecanica",
+    "pfp1": "/img/members/robert_mayor.png",
+    "links": {
+      "LinkedIn": ""
+    }
+  },
+  {
+    "name": "Lucas Ten Bokum Lahoz",
+    "position": "Mecanica",
+    "pfp1": "/img/members/lucas_ten_bokum.png",
+    "links": {
+      "LinkedIn": ""
     }
   },
   {
